@@ -1,0 +1,15 @@
+C:\Users\einvitado.FIT\source\repos\examenParcial01\bin\Debug\net6.0\examenParcial01.exe
+C:\Users\einvitado.FIT\source\repos\examenParcial01\bin\Debug\net6.0\examenParcial01.deps.json
+C:\Users\einvitado.FIT\source\repos\examenParcial01\bin\Debug\net6.0\examenParcial01.runtimeconfig.json
+C:\Users\einvitado.FIT\source\repos\examenParcial01\bin\Debug\net6.0\examenParcial01.dll
+C:\Users\einvitado.FIT\source\repos\examenParcial01\bin\Debug\net6.0\examenParcial01.pdb
+C:\Users\einvitado.FIT\source\repos\examenParcial01\obj\Debug\net6.0\examenParcial01.csproj.AssemblyReference.cache
+C:\Users\einvitado.FIT\source\repos\examenParcial01\obj\Debug\net6.0\examenParcial01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\einvitado.FIT\source\repos\examenParcial01\obj\Debug\net6.0\examenParcial01.AssemblyInfoInputs.cache
+C:\Users\einvitado.FIT\source\repos\examenParcial01\obj\Debug\net6.0\examenParcial01.AssemblyInfo.cs
+C:\Users\einvitado.FIT\source\repos\examenParcial01\obj\Debug\net6.0\examenParcial01.csproj.CoreCompileInputs.cache
+C:\Users\einvitado.FIT\source\repos\examenParcial01\obj\Debug\net6.0\examenParcial01.dll
+C:\Users\einvitado.FIT\source\repos\examenParcial01\obj\Debug\net6.0\refint\examenParcial01.dll
+C:\Users\einvitado.FIT\source\repos\examenParcial01\obj\Debug\net6.0\examenParcial01.pdb
+C:\Users\einvitado.FIT\source\repos\examenParcial01\obj\Debug\net6.0\examenParcial01.genruntimeconfig.cache
+C:\Users\einvitado.FIT\source\repos\examenParcial01\obj\Debug\net6.0\ref\examenParcial01.dll
